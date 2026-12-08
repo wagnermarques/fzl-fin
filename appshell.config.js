@@ -29,5 +29,7 @@ export default defineAppShellConfig({
     description: 'Finanças pessoais e domésticas em partidas dobradas.',
     background_color: '#fffbfe',
     theme_color: '#0b6e4f',
+    scope: '/fzl-fin/',
+    start_url: '/fzl-fin/',
   },
 })
