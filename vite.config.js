@@ -6,6 +6,7 @@ export default defineConfig(
   mergeConfig(
     appshellConfig(appShell),
     {
+      base: '/fzl-fin/',
       server: { port: 5173 },
       test: {
         environment: 'happy-dom',
